@@ -74,18 +74,18 @@ I like finding the bug nobody else found — and then automating the fix.
 ## 📈 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Merxxotas&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark" alt="GitHub stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Merxxotas&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark" alt="GitHub stats" height="170" />
   <img src="https://streak-stats.demolab.com?user=Merxxotas&hide_border=true&theme=dark&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Merxxotas&layout=compact&hide_border=true&theme=dark&hide=JavaScript&langs_count=8" alt="Top languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Merxxotas&layout=compact&hide_border=true&theme=dark&hide=JavaScript&langs_count=8" alt="Top languages" height="170" />
 </p>
 
 ## 🔥 Recent activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Merxxotas&theme=github-dark&hide_border=true&area=true" alt="Recent contribution activity" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Merxxotas&theme=github-dark&hide_border=true&area=true" alt="Recent contribution activity" />
 </p>
 
 ---
